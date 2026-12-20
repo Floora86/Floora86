@@ -1,6 +1,6 @@
 <div align="center">
 
-## Hi, I'm Ash
+## Hi, I'm Floora
 
  Machine Learning & Deep Learning · Aspiring Agentic AI Engineer**
 
