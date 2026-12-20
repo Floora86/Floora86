@@ -1,8 +1,8 @@
 <div align="center">
 
-## Hi, I'm Ashwini
+## Hi, I'm Ash
 
-**CSE Student · Machine Learning & Deep Learning · Aspiring Agentic AI Engineer**
+ Machine Learning & Deep Learning · Aspiring Agentic AI Engineer**
 
 building across **ML, Deep Learning & open source**
 
